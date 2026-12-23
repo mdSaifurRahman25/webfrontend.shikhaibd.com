@@ -68,7 +68,7 @@ export default function PricingDetailsExtra({
         },
         {
           q: "How does the 2-Month Money-Back Guarantee work?",
-          a: "If Shikhai does not fit your institution within 60 days of your first payment, request a refund via support and receive 100% back.",
+          a: "If ShikhaiBD does not fit your institution within 60 days of your first payment, request a refund via support and receive 100% back.",
         },
       ];
 

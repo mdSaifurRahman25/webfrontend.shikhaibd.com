@@ -4,9 +4,9 @@ import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | Shikhai (shikhaibd.com)",
+  title: "Terms and Conditions | ShikhaiBD (shikhaibd.com)",
   description:
-    "Terms of service governing the use of Shikhai LMS SaaS for instructors, institutions, and students.",
+    "Terms of service governing the use of ShikhaiBD LMS SaaS for instructors, institutions, and students.",
   alternates: { canonical: "https://shikhaibd.com/terms-and-conditions" },
 };
 
@@ -21,7 +21,7 @@ export default function TermsPage() {
           Terms &amp; Conditions
         </h1>
         <p className="mt-2 text-xs text-zinc-400">
-          Effective Date: December 2026 • Shikhai (shikhaibd.com)
+          Effective Date: December 2026 • ShikhaiBD (shikhaibd.com)
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-300">
@@ -30,7 +30,7 @@ export default function TermsPage() {
               1. Platform Usage
             </h2>
             <p className="mt-2">
-              Shikhai provides multi-tenant LMS infrastructure for educational
+              ShikhaiBD provides multi-tenant LMS infrastructure for educational
               institutions and independent instructors. Account holders are
               responsible for maintaining the confidentiality of their login
               credentials and ensuring uploaded course materials do not infringe
@@ -66,7 +66,7 @@ export default function TermsPage() {
               4. Account Suspension
             </h2>
             <p className="mt-2">
-              Shikhai reserves the right to block accounts engaged in payment
+              ShikhaiBD reserves the right to block accounts engaged in payment
               fraud, piracy, or platform abuse.
             </p>
           </section>

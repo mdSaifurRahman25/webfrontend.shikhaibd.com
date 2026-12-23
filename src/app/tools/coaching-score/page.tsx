@@ -96,7 +96,7 @@ export default function CoachingScorePage() {
                     : "অসাধারণ! White-Label Custom Domain ও Mobile App দিয়ে ব্র্যান্ডিং পরবর্তী লেভেলে নিন।"}
               </p>
               <div className="mt-4 rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 text-xs text-indigo-200">
-                সাজেস্টেড প্ল্যান: <strong>Shikhai {recommendedPlan}</strong>
+                সাজেস্টেড প্ল্যান: <strong>ShikhaiBD {recommendedPlan}</strong>
               </div>
             </div>
 

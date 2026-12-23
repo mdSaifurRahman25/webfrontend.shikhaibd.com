@@ -4,9 +4,9 @@ import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Shikhai (shikhaibd.com)",
+  title: "Privacy Policy | ShikhaiBD (shikhaibd.com)",
   description:
-    "How Shikhai (shikhaibd.com) collects, protects, and uses student, instructor, and academy data responsibly.",
+    "How ShikhaiBD (shikhaibd.com) collects, protects, and uses student, instructor, and academy data responsibly.",
   alternates: { canonical: "https://shikhaibd.com/privacy-policy" },
 };
 
@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
       <main className="relative z-10 mx-auto w-full max-w-3xl flex-1 px-4 py-14 sm:px-6 lg:px-8">
         <h1 className="text-3xl font-bold tracking-tight">Privacy Policy</h1>
         <p className="mt-2 text-xs text-zinc-400">
-          Effective Date: December 2026 • Shikhai (shikhaibd.com)
+          Effective Date: December 2026 • ShikhaiBD (shikhaibd.com)
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-300">

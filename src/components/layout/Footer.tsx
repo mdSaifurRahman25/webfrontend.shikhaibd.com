@@ -64,7 +64,7 @@ export default function Footer({ locale = "bn" }: { locale?: SupportedLocale }) 
             <ul className="mt-3 space-y-2 text-sm text-zinc-400">
               <li>
                 <Link href="/about" className="hover:text-white">
-                  {isBn ? "আমাদের সম্পর্কে" : "About Shikhai"}
+                  {isBn ? "আমাদের সম্পর্কে" : "About ShikhaiBD"}
                 </Link>
               </li>
               <li>

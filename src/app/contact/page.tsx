@@ -6,9 +6,9 @@ import SoftBackdrop from "@/components/ui/SoftBackdrop";
 import DemoBookingForm from "@/components/homepage/DemoBookingForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Free Demo | Shikhai (shikhaibd.com)",
+  title: "Contact & Free Demo | ShikhaiBD (shikhaibd.com)",
   description:
-    "Contact the Shikhai team for a live coaching/LMS demo, custom domain setup, or institutional onboarding across Bangladesh.",
+    "Contact the ShikhaiBD team for a live coaching/LMS demo, custom domain setup, or institutional onboarding across Bangladesh.",
   alternates: { canonical: "https://shikhaibd.com/contact" },
 };
 

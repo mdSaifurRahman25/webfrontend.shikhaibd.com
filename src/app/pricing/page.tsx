@@ -6,9 +6,9 @@ import PricingSection from "@/components/pricing/PricingSection";
 import PricingDetailsExtra from "@/components/pricing/PricingDetailsExtra";
 
 export const metadata: Metadata = {
-  title: "প্যাকেজ ও প্রাইসিং (BDT) | Shikhai LMS",
+  title: "প্যাকেজ ও প্রাইসিং (BDT) | ShikhaiBD LMS",
   description:
-    "বাংলাদেশের স্কুল, মাদ্রাসা, কোচিং সেন্টার ও অনলাইন টিচারদের জন্য Shikhai LMS-এর ৪টি সাশ্রয়ী BDT প্যাকেজ এবং ২ মাসের মানি-ব্যাক গ্যারান্টি।",
+    "বাংলাদেশের স্কুল, মাদ্রাসা, কোচিং সেন্টার ও অনলাইন টিচারদের জন্য ShikhaiBD LMS-এর ৪টি সাশ্রয়ী BDT প্যাকেজ এবং ২ মাসের মানি-ব্যাক গ্যারান্টি।",
   alternates: {
     canonical: "/pricing",
     languages: {

@@ -29,10 +29,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const author = getAuthorBySlug(slug);
-  if (!author) return { title: "Author Not Found | Shikhai" };
+  if (!author) return { title: "Author Not Found | ShikhaiBD" };
 
   return {
-    title: `${author.name} (${author.banglaName}) — Author | Shikhai`,
+    title: `${author.name} (${author.banglaName}) — Author | ShikhaiBD`,
     description: author.shortBio,
     alternates: { canonical: `https://shikhaibd.com/authors/${author.slug}` },
   };
@@ -62,7 +62,7 @@ export default async function AuthorProfilePage({
     },
     worksFor: {
       "@type": "Organization",
-      name: "Shikhai (shikhaibd.com)",
+      name: "ShikhaiBD (shikhaibd.com)",
       url: "https://shikhaibd.com",
     },
     knowsAbout: author.expertise,

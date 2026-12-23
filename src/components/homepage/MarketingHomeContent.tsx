@@ -179,14 +179,14 @@ export default function MarketingHomeContent({
             <>
               হিসাব সামলানো থেকে অনলাইন কোর্স বিক্রি —{" "}
               <span className="bg-gradient-to-r from-indigo-400 via-violet-400 to-cyan-400 bg-clip-text text-transparent">
-                সবকিছু এখন Shikhai-তে
+                সবকিছু এখন ShikhaiBD-তে
               </span>
             </>
           ) : (
             <>
               From Managing Batches to Selling Courses —{" "}
               <span className="bg-gradient-to-r from-indigo-400 via-violet-400 to-cyan-400 bg-clip-text text-transparent">
-                Everything Runs on Shikhai
+                Everything Runs on ShikhaiBD
               </span>
             </>
           )}

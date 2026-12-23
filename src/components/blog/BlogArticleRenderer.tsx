@@ -31,7 +31,7 @@ export default function BlogArticleRenderer({ post }: BlogArticleRendererProps) 
       : undefined,
     publisher: {
       "@type": "Organization",
-      name: "Shikhai (shikhaibd.com)",
+      name: "ShikhaiBD (shikhaibd.com)",
       url: "https://shikhaibd.com",
     },
   };

@@ -6,9 +6,9 @@ import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 
 export const metadata: Metadata = {
-  title: "Refund Policy — 2-Month Money-Back Guarantee | Shikhai",
+  title: "Refund Policy — 2-Month Money-Back Guarantee | ShikhaiBD",
   description:
-    "Shikhai offers a transparent 2-Month (60-Day) 100% Money-Back Guarantee on all SaaS subscription plans in Bangladesh.",
+    "ShikhaiBD offers a transparent 2-Month (60-Day) 100% Money-Back Guarantee on all SaaS subscription plans in Bangladesh.",
   alternates: { canonical: "https://shikhaibd.com/refund-policy" },
 };
 
@@ -28,7 +28,7 @@ export default function RefundPolicyPage() {
           Refund Policy
         </h1>
         <p className="mt-2 text-xs text-zinc-400">
-          Effective Date: December 2026 • Shikhai (shikhaibd.com)
+          Effective Date: December 2026 • ShikhaiBD (shikhaibd.com)
         </p>
 
         <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-300">
@@ -37,12 +37,12 @@ export default function RefundPolicyPage() {
               Our 60-Day Promise to Bangladeshi Educators
             </h2>
             <p className="mt-2">
-              Every new Shikhai SaaS subscription (Essential, Complete, Growth,
+              Every new ShikhaiBD SaaS subscription (Essential, Complete, Growth,
               or Scale) is backed by our{" "}
               <strong className="text-white">
                 2-Month (60-Day) 100% Money-Back Guarantee
               </strong>
-              . If Shikhai does not meet your institution&apos;s workflow within
+              . If ShikhaiBD does not meet your institution&apos;s workflow within
               60 days of your first payment, request a refund and we will return
               100% of your subscription fee.
             </p>

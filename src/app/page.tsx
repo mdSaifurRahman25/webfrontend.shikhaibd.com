@@ -14,7 +14,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Shikhai Multi-Tenant LMS SaaS",
+    name: "ShikhaiBD Multi-Tenant LMS SaaS",
     applicationCategory: "EducationalApplication",
     operatingSystem: "Web, Android, iOS",
     offers: {

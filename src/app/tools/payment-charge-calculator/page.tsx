@@ -156,7 +156,7 @@ export default function PaymentChargeCalculatorPage() {
               href="/pricing"
               className="mt-6 block rounded-xl bg-indigo-600 py-3 text-center text-sm font-semibold text-white hover:bg-indigo-500"
             >
-              Shikhai-তে SSLCommerz ও EPS অটো-পেমেন্ট চালু করুন
+              ShikhaiBD-তে SSLCommerz ও EPS অটো-পেমেন্ট চালু করুন
             </Link>
           </div>
         </div>

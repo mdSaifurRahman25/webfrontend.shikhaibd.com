@@ -8,7 +8,7 @@ import { getStarterPostsByLocale } from "@/data/blogPosts";
 import { getAuthorBySlug } from "@/data/authors";
 
 export const metadata: Metadata = {
-  title: "Shikhai Blog — LMS, Coaching SaaS & EdTech Guides (EN)",
+  title: "ShikhaiBD Blog — LMS, Coaching SaaS & EdTech Guides (EN)",
   description:
     "In-depth English guides on choosing the best LMS in Bangladesh, SSLCommerz & EPS local payments, and launching white-label online academies.",
   alternates: {
@@ -32,7 +32,7 @@ export default function EnglishBlogPage() {
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <span className="inline-flex rounded-full border border-cyan-400/30 bg-cyan-500/10 px-3 py-1 text-xs font-semibold text-cyan-300">
-              Shikhai English Blog
+              ShikhaiBD English Blog
             </span>
             <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
               EdTech &amp; Multi-Tenant LMS Playbooks

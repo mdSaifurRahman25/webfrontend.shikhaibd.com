@@ -52,7 +52,7 @@ export default function CookieConsentBanner() {
         >
           <p className="text-xs leading-relaxed text-zinc-300">
             We use essential cookies for secure login and optional analytics
-            cookies to improve Shikhai. Read our{" "}
+            cookies to improve ShikhaiBD. Read our{" "}
             <Link
               href="/privacy-policy"
               className="text-cyan-300 underline hover:text-cyan-200"

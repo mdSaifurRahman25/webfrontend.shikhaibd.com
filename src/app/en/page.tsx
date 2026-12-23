@@ -5,7 +5,7 @@ import SoftBackdrop from "@/components/ui/SoftBackdrop";
 import MarketingHomeContent from "@/components/homepage/MarketingHomeContent";
 
 export const metadata: Metadata = {
-  title: "Shikhai — Multi-Tenant LMS & Coaching Center Software in Bangladesh",
+  title: "ShikhaiBD — Multi-Tenant LMS & Coaching Center Software in Bangladesh",
   description:
     "Launch your own branded online academy with custom domains, video lessons, automated SSLCommerz & EPS payments, and a native mobile app.",
   alternates: {

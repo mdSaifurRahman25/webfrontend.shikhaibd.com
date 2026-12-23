@@ -10,7 +10,7 @@ import SoftBackdrop from "@/components/ui/SoftBackdrop";
 export default function StudentIdCardMakerPage() {
   const [lang, setLang] = useState<"bn" | "en">("bn");
   const isBn = lang === "bn";
-  const [instituteName, setInstituteName] = useState("Shikhai Model Coaching");
+  const [instituteName, setInstituteName] = useState("ShikhaiBD Model Coaching");
   const [studentName, setStudentName] = useState("Mahmudul Hasan");
   const [rollId, setRollId] = useState("STD-2026-108");
   const [className, setClassName] = useState("HSC Science — Batch A");
@@ -228,7 +228,7 @@ export default function StudentIdCardMakerPage() {
             <p className="max-w-sm text-center text-xs text-zinc-400 print:hidden">
               শত শত স্টুডেন্টের আইডি কার্ড ও হাজিরা অটোমেট করতে{" "}
               <Link href="/pricing" className="text-cyan-300 underline">
-                Shikhai Complete প্ল্যান দেখুন
+                ShikhaiBD Complete প্ল্যান দেখুন
               </Link>
               ।
             </p>

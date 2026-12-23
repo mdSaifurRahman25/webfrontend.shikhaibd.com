@@ -5,16 +5,16 @@ import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 
 export const metadata: Metadata = {
-  title: "FAQs — Frequently Asked Questions | Shikhai (shikhaibd.com)",
+  title: "FAQs — Frequently Asked Questions | ShikhaiBD (shikhaibd.com)",
   description:
-    "Answers to common questions about Shikhai LMS pricing, custom domains, SSLCommerz & EPS bKash/Nagad payments, and our 2-month money-back guarantee.",
+    "Answers to common questions about ShikhaiBD LMS pricing, custom domains, SSLCommerz & EPS bKash/Nagad payments, and our 2-month money-back guarantee.",
   alternates: { canonical: "https://shikhaibd.com/faqs" },
 };
 
 const FAQ_ITEMS = [
   {
-    q: "শিখাই (Shikhai) কী এবং কাদের জন্য তৈরি?",
-    a: "Shikhai হলো বাংলাদেশের স্কুল, মাদ্রাসা, কোচিং সেন্টার এবং অনলাইন শিক্ষকদের জন্য একটি মাল্টি-টেন্যান্ট LMS ও এডুকেশন ম্যানেজমেন্ট সফটওয়্যার। এখানে আপনি নিজের ব্র্যান্ডেড ওয়েবসাইট, ভিডিও/PDF কোর্স, স্টুডেন্ট এনরোলমেন্ট ও অটোমেটিক ফি কালেকশন সব এক জায়গায় চালাতে পারবেন।",
+    q: "শিখাই (ShikhaiBD) কী এবং কাদের জন্য তৈরি?",
+    a: "ShikhaiBD হলো বাংলাদেশের স্কুল, মাদ্রাসা, কোচিং সেন্টার এবং অনলাইন শিক্ষকদের জন্য একটি মাল্টি-টেন্যান্ট LMS ও এডুকেশন ম্যানেজমেন্ট সফটওয়্যার। এখানে আপনি নিজের ব্র্যান্ডেড ওয়েবসাইট, ভিডিও/PDF কোর্স, স্টুডেন্ট এনরোলমেন্ট ও অটোমেটিক ফি কালেকশন সব এক জায়গায় চালাতে পারবেন।",
   },
   {
     q: "আমি কি শুরুতেই আমার নিজের সাবডোমেইন এবং পরে কাস্টম ডোমেইন পাব?",
@@ -26,7 +26,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "২ মাসের মানি-ব্যাক গ্যারান্টি কীভাবে কাজ করে?",
-    a: "আপনি যেকোনো পেইড প্ল্যান নেওয়ার ৬০ দিনের মধ্যে যদি মনে করেন Shikhai আপনার প্রতিষ্ঠানের জন্য উপযুক্ত নয়, আমাদের সাপোর্টে জানালে আমরা ১০০% টাকা রিফান্ড করে দেব। বিস্তারিত জানতে Refund Policy পেজ দেখুন।",
+    a: "আপনি যেকোনো পেইড প্ল্যান নেওয়ার ৬০ দিনের মধ্যে যদি মনে করেন ShikhaiBD আপনার প্রতিষ্ঠানের জন্য উপযুক্ত নয়, আমাদের সাপোর্টে জানালে আমরা ১০০% টাকা রিফান্ড করে দেব। বিস্তারিত জানতে Refund Policy পেজ দেখুন।",
   },
   {
     q: "স্টুডেন্টরা কি মোবাইল থেকেও ক্লাস করতে পারবে?",
@@ -69,7 +69,7 @@ export default function FaqsPage() {
           Frequently Asked Questions
         </h1>
         <p className="mt-2 text-sm text-zinc-400">
-          Shikhai LMS, প্রাইসিং, কাস্টম ডোমেইন এবং পেমেন্ট নিয়ে সাধারণ প্রশ্নের
+          ShikhaiBD LMS, প্রাইসিং, কাস্টম ডোমেইন এবং পেমেন্ট নিয়ে সাধারণ প্রশ্নের
           উত্তর।
         </p>
 

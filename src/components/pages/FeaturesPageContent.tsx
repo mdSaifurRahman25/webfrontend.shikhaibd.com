@@ -62,7 +62,7 @@ export default function FeaturesPageContent({
         {
           icon: Smartphone,
           title: "১০০% মোবাইল-ফার্স্ট ওয়েব + Android/iOS অ্যাপ",
-          desc: "স্টুডেন্টরা মোবাইল ব্রাউজার বা Shikhai Expo মোবাইল অ্যাপ থেকে যেকোনো সময় ক্লাস ও পেমেন্ট করতে পারবে।",
+          desc: "স্টুডেন্টরা মোবাইল ব্রাউজার বা ShikhaiBD Expo মোবাইল অ্যাপ থেকে যেকোনো সময় ক্লাস ও পেমেন্ট করতে পারবে।",
         },
       ]
     : [

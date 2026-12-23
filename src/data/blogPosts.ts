@@ -46,11 +46,11 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
         ],
       },
       {
-        heading: "ম্যানুয়াল বনাম Shikhai ডিজিটাল কোচিং তুলনা",
+        heading: "ম্যানুয়াল বনাম ShikhaiBD ডিজিটাল কোচিং তুলনা",
         blocks: [
           {
             type: "table",
-            headers: ["বিষয়", "কাগজ ও ফেসবুক গ্রুপ", "Shikhai LMS SaaS"],
+            headers: ["বিষয়", "কাগজ ও ফেসবুক গ্রুপ", "ShikhaiBD LMS SaaS"],
             rows: [
               ["ফি কালেকশন", "ম্যানুয়াল বিকাশ স্ক্রিনশট চেক", "অটোমেটিক SSLCommerz ও EPS + ইনভয়েস"],
               ["ভিডিও সিকিউরিটি", "লিংক শেয়ার হলে সবাই দেখতে পায়", "সার্ভার-সাইড এনরোলমেন্ট লক"],
@@ -62,14 +62,14 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
     ],
     faqs: [
       {
-        question: "Shikhai শুরু করতে কি নিজস্ব ডোমেইন আগে থেকেই কিনতে হবে?",
+        question: "ShikhaiBD শুরু করতে কি নিজস্ব ডোমেইন আগে থেকেই কিনতে হবে?",
         answer:
           "না। প্রথম দিনেই আপনি ফ্রি সাবডোমেইন (yourname.shikhaibd.com) দিয়ে পুরো কোচিং চালু করতে পারবেন এবং পরে যেকোনো সময় কাস্টম ডোমেইন কানেক্ট করতে পারবেন।",
       },
       {
         question: "প্যাকেজ পছন্দ না হলে রিফান্ড পাব কি?",
         answer:
-          "হ্যাঁ, Shikhai-এর সব পেইড প্ল্যানে ২ মাসের (৬০ দিন) ১০০% মানি-ব্যাক গ্যারান্টি রয়েছে।",
+          "হ্যাঁ, ShikhaiBD-এর সব পেইড প্ল্যানে ২ মাসের (৬০ দিন) ১০০% মানি-ব্যাক গ্যারান্টি রয়েছে।",
       },
     ],
   },
@@ -105,7 +105,7 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
             type: "list",
             ordered: true,
             items: [
-              "Shikhai-এ ইনস্ট্রাক্টর অ্যাকাউন্ট তৈরি করে আপনার একাডেমি সাবডোমেইন সেট করুন।",
+              "ShikhaiBD-এ ইনস্ট্রাক্টর অ্যাকাউন্ট তৈরি করে আপনার একাডেমি সাবডোমেইন সেট করুন।",
               "কোর্সের টাইটেল, ফি (BDT), ব্যাচ সিট লিমিট এবং মডিউল/ভিডিও যুক্ত করুন।",
               "আপনার একাডেমি লিংক ফেসবুক বা ইউটিউবে শেয়ার করুন — SSLCommerz ও EPS অটো পেমেন্ট সংগ্রহ করবে।",
             ],
@@ -169,7 +169,7 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
     ],
     faqs: [
       {
-        question: "Does Shikhai support both SSLCommerz and EPS?",
+        question: "Does ShikhaiBD support both SSLCommerz and EPS?",
         answer:
           "Yes. Both SSLCommerz and EPS are natively integrated with server-to-server verification and printable official invoices.",
       },
@@ -181,7 +181,7 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
     locale: "en",
     category: "tutorials",
     excerpt:
-      "Step-by-step walkthrough on starting with a free Shikhai subdomain on Day 1 and upgrading to your own custom domain without losing students or SEO.",
+      "Step-by-step walkthrough on starting with a free ShikhaiBD subdomain on Day 1 and upgrading to your own custom domain without losing students or SEO.",
     primaryKeyword: "white-label LMS custom domain Bangladesh",
     authorSlug: "bonhishikha-majumder",
     readingTimeMinutes: 5,
@@ -192,11 +192,11 @@ export const STARTER_BLOG_POSTS: BlogPostItem[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "You do not need to buy a domain or hire a developer to launch your online academy. On Shikhai, every instructor immediately gets a branded subdomain like jahangirkabir.shikhaibd.com. Whenever you are ready to build long-term brand authority, simply connect jahangirkabir.com from your Instructor Studio.",
+            text: "You do not need to buy a domain or hire a developer to launch your online academy. On ShikhaiBD, every instructor immediately gets a branded subdomain like jahangirkabir.shikhaibd.com. Whenever you are ready to build long-term brand authority, simply connect jahangirkabir.com from your Instructor Studio.",
           },
           {
             type: "callout",
-            text: "Because Shikhai resolves tenants dynamically via Next.js proxy middleware, your students stay on yourname.com in the browser address bar with automatic HTTPS.",
+            text: "Because ShikhaiBD resolves tenants dynamically via Next.js proxy middleware, your students stay on yourname.com in the browser address bar with automatic HTTPS.",
           },
         ],
       },

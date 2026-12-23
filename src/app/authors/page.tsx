@@ -6,9 +6,9 @@ import AuthorBioCard from "@/components/blog/AuthorBioCard";
 import { getAllAuthors } from "@/data/authors";
 
 export const metadata: Metadata = {
-  title: "Editorial Team & Authors | Shikhai (shikhaibd.com)",
+  title: "Editorial Team & Authors | ShikhaiBD (shikhaibd.com)",
   description:
-    "Meet the founder and editorial team behind Shikhai — Md Saifur Rahman and Bonhishikha Majumder — sharing practical LMS, EdTech, and coaching growth guides for Bangladesh.",
+    "Meet the founder and editorial team behind ShikhaiBD — Md Saifur Rahman and Bonhishikha Majumder — sharing practical LMS, EdTech, and coaching growth guides for Bangladesh.",
   alternates: { canonical: "https://shikhaibd.com/authors" },
 };
 
@@ -26,11 +26,11 @@ export default function AuthorsPage() {
             E-E-A-T Editorial Standards
           </span>
           <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
-            Meet the Shikhai Editorial Team
+            Meet the ShikhaiBD Editorial Team
           </h1>
           <p className="mt-3 text-sm leading-relaxed text-zinc-400 sm:text-base">
             Every technical guide, coaching management playbook, and Bangla/English
-            EdTech tutorial on Shikhai is authored and fact-checked by real
+            EdTech tutorial on ShikhaiBD is authored and fact-checked by real
             practitioners in Bangladesh.
           </p>
         </div>

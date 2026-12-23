@@ -153,7 +153,7 @@ export default function CoachingLossCalculatorPage() {
               </div>
 
               <div className="rounded-xl border border-emerald-500/25 bg-emerald-500/10 p-4 text-sm text-emerald-200">
-                Shikhai Complete প্ল্যান ব্যবহার করলে বছরে আনুমানিক{" "}
+                ShikhaiBD Complete প্ল্যান ব্যবহার করলে বছরে আনুমানিক{" "}
                 <strong>৳{netAnnualSavings.toLocaleString("en-BD")}</strong>{" "}
                 পর্যন্ত নিট সাশ্রয় সম্ভব!
               </div>
@@ -163,7 +163,7 @@ export default function CoachingLossCalculatorPage() {
               href="/pricing"
               className="mt-6 block rounded-xl bg-indigo-600 py-3 text-center text-sm font-semibold text-white hover:bg-indigo-500"
             >
-              Shikhai প্ল্যান দেখুন (৬০ দিন মানি-ব্যাক)
+              ShikhaiBD প্ল্যান দেখুন (৬০ দিন মানি-ব্যাক)
             </Link>
           </div>
         </div>
