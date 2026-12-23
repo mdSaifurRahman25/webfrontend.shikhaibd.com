@@ -18,12 +18,14 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
     ? [
         { href: "/#features", label: "ফিচার" },
         { href: "/pricing", label: "প্রাইসিং" },
+        { href: "/tools", label: "ফ্রি টুলস" },
         { href: "/blog", label: "ব্লগ" },
         { href: "/#demo", label: "ফ্রি ডেমো" },
       ]
     : [
         { href: "/en#features", label: "Features" },
         { href: "/en/pricing", label: "Pricing" },
+        { href: "/tools", label: "Free Tools" },
         { href: "/en/blog", label: "Blog" },
         { href: "/en#demo", label: "Free Demo" },
       ];
