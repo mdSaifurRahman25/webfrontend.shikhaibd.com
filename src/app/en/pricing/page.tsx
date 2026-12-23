@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 import PricingSection from "@/components/pricing/PricingSection";
+import PricingDetailsExtra from "@/components/pricing/PricingDetailsExtra";
 
 export const metadata: Metadata = {
-  title: "BDT Subscription Plans & Pricing | Shikhai LMS",
+  title: "Pricing Plans in BDT | ShikhaiBD Multi-Tenant LMS",
   description:
-    "Transparent BDT pricing plans for Bangladeshi coaching centers, schools, madrasas, and online course creators with a 2-month money-back guarantee.",
+    "Transparent BDT SaaS pricing for Bangladeshi schools, madrasas, coaching centers, and online teachers — backed by a 2-Month Money-Back Guarantee.",
   alternates: {
     canonical: "/en/pricing",
     languages: {
@@ -24,7 +26,9 @@ export default function EnglishPricingPage() {
       <Navbar locale="en" />
       <main className="relative z-10 flex-1">
         <PricingSection locale="en" />
+        <PricingDetailsExtra locale="en" />
       </main>
+      <Footer locale="en" />
     </div>
   );
 }

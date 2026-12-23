@@ -210,7 +210,7 @@ export default function MarketingHomeContent({
             <ArrowRight className="h-4 w-4" />
           </a>
           <Link
-            href="#demo"
+            href={isBn ? "/demo" : "/en/demo"}
             className={cn(
               buttonVariants({ variant: "outline", size: "lg" }),
               "w-full sm:w-auto"

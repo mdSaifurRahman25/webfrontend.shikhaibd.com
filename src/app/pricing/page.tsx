@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import SoftBackdrop from "@/components/ui/SoftBackdrop";
 import PricingSection from "@/components/pricing/PricingSection";
+import PricingDetailsExtra from "@/components/pricing/PricingDetailsExtra";
 
 export const metadata: Metadata = {
   title: "প্যাকেজ ও প্রাইসিং (BDT) | Shikhai LMS",
@@ -24,7 +26,9 @@ export default function BanglaPricingPage() {
       <Navbar locale="bn" />
       <main className="relative z-10 flex-1">
         <PricingSection locale="bn" />
+        <PricingDetailsExtra locale="bn" />
       </main>
+      <Footer locale="bn" />
     </div>
   );
 }
