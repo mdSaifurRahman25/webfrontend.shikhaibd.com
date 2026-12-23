@@ -1,0 +1,84 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import Script from "next/script";
+
+const CONSENT_KEY = "shikhai_cookie_consent_v1";
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "";
+
+export default function CookieConsentBanner() {
+  const [consent, setConsent] = useState<"accepted" | "rejected" | null>(null);
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+    try {
+      const saved = window.localStorage.getItem(CONSENT_KEY);
+      if (saved === "accepted" || saved === "rejected") {
+        setConsent(saved);
+      }
+    } catch {
+      // Ignore storage errors in restricted browsers
+    }
+  }, []);
+
+  const handleChoice = (choice: "accepted" | "rejected") => {
+    setConsent(choice);
+    try {
+      window.localStorage.setItem(CONSENT_KEY, choice);
+    } catch {
+      // Ignore
+    }
+  };
+
+  return (
+    <>
+      {consent === "accepted" && GTM_ID && (
+        <Script
+          id="shikhai-gtm"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`,
+          }}
+        />
+      )}
+
+      {mounted && consent === null && (
+        <div
+          role="dialog"
+          aria-label="Cookie consent"
+          className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-2xl rounded-2xl border border-white/15 bg-zinc-950/95 p-4 shadow-2xl backdrop-blur-md sm:flex sm:items-center sm:justify-between sm:gap-4"
+        >
+          <p className="text-xs leading-relaxed text-zinc-300">
+            We use essential cookies for secure login and optional analytics
+            cookies to improve Shikhai. Read our{" "}
+            <Link
+              href="/privacy-policy"
+              className="text-cyan-300 underline hover:text-cyan-200"
+            >
+              Privacy Policy
+            </Link>
+            .
+          </p>
+          <div className="mt-3 flex shrink-0 gap-2 sm:mt-0">
+            <button
+              type="button"
+              onClick={() => handleChoice("rejected")}
+              className="rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-white/10"
+            >
+              Essential Only
+            </button>
+            <button
+              type="button"
+              onClick={() => handleChoice("accepted")}
+              className="rounded-xl bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-500"
+            >
+              Accept All
+            </button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
