@@ -19,6 +19,19 @@ export const metadata: Metadata = {
   title: "Shikhai — বাংলাদেশের সেরা অনলাইন কোর্স ও কোচিং LMS সফটওয়্যার",
   description:
     "নিজের সাবডোমেইন বা কাস্টম ডোমেইনে অনলাইন কোর্স বিক্রি, স্টুডেন্ট ম্যানেজমেন্ট ও SSLCommerz/EPS পেমেন্ট এক জায়গায়।",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    title: "ShikhaiBD — Multi-Tenant LMS & Coaching SaaS",
+    description:
+      "Launch your branded academy website, courses, and mobile app with SSLCommerz & EPS.",
+    images: [{ url: "/brand/og-image.png", width: 1200, height: 630, alt: "ShikhaiBD" }],
+  },
   alternates: {
     canonical: "/",
     languages: {
