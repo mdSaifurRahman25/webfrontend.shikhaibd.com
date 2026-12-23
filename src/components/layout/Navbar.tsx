@@ -57,7 +57,7 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-2.5 md:flex">
           {/* Biddaan-inspired Dual-Language Pill Switcher */}
           <Link
             href={isBn ? "/en" : "/"}
@@ -69,10 +69,17 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
           </Link>
 
           <a
+            href={`${APP_URL}/login`}
+            className={cn(buttonVariants({ variant: "outline", size: "sm" }))}
+          >
+            {isBn ? "সাইন ইন" : "Sign In"}
+          </a>
+
+          <a
             href={`${APP_URL}/register`}
             className={cn(buttonVariants({ variant: "animated", size: "sm" }))}
           >
-            {isBn ? "ফ্রি শুরু করুন" : "Start Free"}
+            {isBn ? "শুরু করুন" : "Get Started"}
           </a>
         </div>
 
@@ -99,20 +106,28 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
                 {item.label}
               </Link>
             ))}
-            <div className="mt-3 flex items-center gap-2 border-t border-white/10 pt-3">
+            <div className="mt-3 flex flex-col gap-2 border-t border-white/10 pt-3">
+              <div className="flex items-center gap-2">
+                <a
+                  href={`${APP_URL}/login`}
+                  className={cn(buttonVariants({ variant: "outline", size: "sm" }), "flex-1")}
+                >
+                  {isBn ? "সাইন ইন" : "Sign In"}
+                </a>
+                <a
+                  href={`${APP_URL}/register`}
+                  className={cn(buttonVariants({ variant: "animated", size: "sm" }), "flex-1")}
+                >
+                  {isBn ? "শুরু করুন" : "Get Started"}
+                </a>
+              </div>
               <Link
                 href={isBn ? "/en" : "/"}
                 onClick={() => setOpen(false)}
-                className={cn(buttonVariants({ variant: "outline", size: "sm" }), "flex-1")}
+                className={cn(buttonVariants({ variant: "ghost", size: "sm" }), "w-full")}
               >
-                {isBn ? "Switch to English" : "বাংলায় দেখুন"}
+                {isBn ? "Switch to English (/en)" : "বাংলায় দেখুন (/)"}
               </Link>
-              <a
-                href={`${APP_URL}/register`}
-                className={cn(buttonVariants({ variant: "animated", size: "sm" }), "flex-1")}
-              >
-                {isBn ? "ফ্রি শুরু করুন" : "Start Free"}
-              </a>
             </div>
           </div>
         </div>
