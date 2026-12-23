@@ -57,13 +57,43 @@ export default function Footer({ locale = "bn" }: { locale?: SupportedLocale }) 
 
           <div>
             <h4 className="text-sm font-semibold text-white">
-              {isBn ? "কাদের জন্য" : "Who It's For"}
+              {isBn ? "কোম্পানি ও লিগ্যাল" : "Company & Legal"}
             </h4>
             <ul className="mt-3 space-y-2 text-sm text-zinc-400">
-              <li>{isBn ? "কোচিং সেন্টার" : "Coaching Centers"}</li>
-              <li>{isBn ? "স্কুল ও মাদ্রাসা" : "Schools & Madrasas"}</li>
-              <li>{isBn ? "অনলাইন কোর্স ক্রিয়েটর" : "Online Course Creators"}</li>
-              <li>{isBn ? "হোয়াইট-লেবেল কাস্টম ডোমেইন" : "White-Label Custom Domains"}</li>
+              <li>
+                <Link href="/about" className="hover:text-white">
+                  {isBn ? "আমাদের সম্পর্কে" : "About Shikhai"}
+                </Link>
+              </li>
+              <li>
+                <Link href="/authors" className="hover:text-white">
+                  {isBn ? "এডিটোরিয়াল টিম (Authors)" : "Editorial Team & Authors"}
+                </Link>
+              </li>
+              <li>
+                <Link href="/faqs" className="hover:text-white">
+                  {isBn ? "সাধারণ জিজ্ঞাসা (FAQs)" : "FAQs"}
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-white">
+                  {isBn ? "যোগাযোগ ও ফ্রি ডেমো" : "Contact & Demo"}
+                </Link>
+              </li>
+              <li>
+                <Link href="/refund-policy" className="hover:text-white">
+                  {isBn ? "রিফান্ড পলিসি (৬০ দিন)" : "2-Month Refund Policy"}
+                </Link>
+              </li>
+              <li>
+                <Link href="/privacy-policy" className="hover:text-white">
+                  Privacy Policy
+                </Link>
+                {" • "}
+                <Link href="/terms-and-conditions" className="hover:text-white">
+                  Terms
+                </Link>
+              </li>
             </ul>
           </div>
 
