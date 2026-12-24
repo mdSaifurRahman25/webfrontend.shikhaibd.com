@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Script from "next/script";
+import { Cookie } from "lucide-react";
 
 const CONSENT_KEY = "shikhai_cookie_consent_v1";
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "";
@@ -48,31 +49,39 @@ export default function CookieConsentBanner() {
         <div
           role="dialog"
           aria-label="Cookie consent"
-          className="dark-surface fixed inset-x-4 bottom-4 z-50 mx-auto max-w-2xl rounded-2xl border border-white/15 bg-[#16181D]/95 p-4 text-white shadow-2xl backdrop-blur-md sm:flex sm:items-center sm:justify-between sm:gap-4"
+          className="dark-surface fixed right-4 bottom-4 z-50 w-[calc(100vw-2rem)] max-w-[340px] rounded-2xl border border-white/12 bg-[#16181D]/95 p-4 text-white shadow-2xl shadow-black/25 backdrop-blur-md"
         >
-          <p className="text-xs leading-relaxed text-zinc-300">
-            We use essential cookies for secure login and optional analytics
-            cookies to improve ShikhaiBD. Read our{" "}
-            <Link
-              href="/privacy-policy"
-              className="text-[#4ADE80] underline hover:text-[#86EFAC]"
-            >
-              Privacy Policy
-            </Link>
-            .
-          </p>
-          <div className="mt-3 flex shrink-0 gap-2 sm:mt-0">
+          <div className="flex items-start gap-2.5">
+            <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#1B6B44]/30 text-[#4ADE80]">
+              <Cookie className="h-3.5 w-3.5" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-semibold text-white">Cookie Preferences</p>
+              <p className="mt-1 text-[11.5px] leading-relaxed text-zinc-300">
+                We use essential cookies for secure login and optional analytics
+                to improve ShikhaiBD.{" "}
+                <Link
+                  href="/privacy-policy"
+                  className="text-[#4ADE80] underline hover:text-[#86EFAC]"
+                >
+                  Privacy Policy
+                </Link>
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-3.5 flex items-center justify-end gap-2">
             <button
               type="button"
               onClick={() => handleChoice("rejected")}
-              className="cursor-pointer rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-white/10"
+              className="cursor-pointer rounded-xl border border-white/15 px-3 py-1.5 text-[11.5px] font-medium text-zinc-300 transition hover:bg-white/10 hover:text-white"
             >
               Essential Only
             </button>
             <button
               type="button"
               onClick={() => handleChoice("accepted")}
-              className="cursor-pointer rounded-xl bg-[#1B6B44] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#14532D]"
+              className="cursor-pointer rounded-xl bg-[#1B6B44] px-3.5 py-1.5 text-[11.5px] font-semibold text-white transition hover:bg-[#14532D]"
             >
               Accept All
             </button>
