@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
-import { Geist, Hind_Siliguri } from "next/font/google";
+import { Hind_Siliguri, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
 import CookieConsentBanner from "@/components/analytics/CookieConsentBanner";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const plusJakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+});
+
+const newsreader = Newsreader({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
 });
 
 const hindSiliguri = Hind_Siliguri({
@@ -56,9 +63,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="bn"
-      className={`${geistSans.variable} ${hindSiliguri.variable} h-full antialiased`}
+      className={`${plusJakartaSans.variable} ${newsreader.variable} ${hindSiliguri.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-black text-white">
+      <body className="editorial-site min-h-full flex flex-col bg-[#F7F5F0] text-[#16181D]">
         {children}
         <CookieConsentBanner />
       </body>

@@ -2,16 +2,16 @@ export function Skeleton({ className = "" }: { className?: string }) {
   return (
     <div
       aria-hidden="true"
-      className={`shimmer-skeleton rounded-xl border border-white/[0.06] ${className}`}
+      className={`shimmer-skeleton rounded-xl ${className}`}
     />
   );
 }
 
 export function PageLoadingSkeleton() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-[#F7F5F0] text-[#16181D]">
       {/* Header Skeleton */}
-      <div className="border-b border-white/10 bg-black/80">
+      <div className="border-b border-[#E8E4DC] bg-white/95">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Skeleton className="h-8 w-36" />
           <div className="hidden items-center gap-6 md:flex">
@@ -43,7 +43,7 @@ export function PageLoadingSkeleton() {
           {Array.from({ length: 6 }).map((_, i) => (
             <div
               key={i}
-              className="space-y-3 rounded-2xl border border-white/10 bg-white/[0.02] p-6"
+              className="space-y-3 rounded-2xl border border-[#E8E4DC] bg-white p-6"
             >
               <Skeleton className="h-10 w-10 rounded-xl" />
               <Skeleton className="h-5 w-2/3" />

@@ -32,16 +32,19 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
       ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-black/80 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[#E8E4DC] bg-white/95 text-[#16181D] backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href={isBn ? "/" : "/en"} className="flex items-center">
+        <Link
+          href={isBn ? "/" : "/en"}
+          className="inline-flex items-center rounded-xl bg-[#16181D] px-3 py-1.5"
+        >
           <Image
             src="/brand/logo-dark.svg"
             alt="ShikhaiBD"
-            width={150}
-            height={40}
+            width={136}
+            height={36}
             priority
-            className="h-9 w-auto"
+            className="h-7 w-auto"
           />
         </Link>
 
@@ -50,7 +53,7 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-zinc-300 transition hover:text-white"
+              className="text-sm font-medium text-[#57534E] transition hover:text-[#16181D]"
             >
               {item.label}
             </Link>
@@ -61,11 +64,11 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
           {/* Biddaan-inspired Dual-Language Pill Switcher */}
           <Link
             href={isBn ? "/en" : "/"}
-            className="rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 text-xs font-semibold text-zinc-200 transition hover:border-indigo-400"
+            className="rounded-full border border-[#DDD8CE] bg-[#FAF8F5] px-3 py-1 text-xs font-semibold text-[#57534E] transition hover:border-[#1B6B44]/50"
           >
-            <span className={isBn ? "text-cyan-400" : "text-zinc-400"}>বাং</span>
-            <span className="mx-1.5 text-zinc-600">|</span>
-            <span className={!isBn ? "text-cyan-400" : "text-zinc-400"}>EN</span>
+            <span className={isBn ? "text-[#1B6B44]" : "text-[#78716C]"}>বাং</span>
+            <span className="mx-1.5 text-[#D6D3D1]">|</span>
+            <span className={!isBn ? "text-[#1B6B44]" : "text-[#78716C]"}>EN</span>
           </Link>
 
           <a
@@ -87,26 +90,26 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
           type="button"
           aria-label="Toggle Menu"
           onClick={() => setOpen((p) => !p)}
-          className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/[0.03] text-white md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#DDD8CE] bg-white text-[#16181D] md:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-black/95 px-4 py-4 md:hidden">
+        <div className="border-t border-[#E8E4DC] bg-white px-4 py-4 md:hidden">
           <div className="flex flex-col gap-2">
             {links.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-xl px-3 py-2 text-sm text-zinc-200 hover:bg-white/[0.06]"
+                className="rounded-xl px-3 py-2 text-sm font-medium text-[#292524] hover:bg-[#F7F5F0]"
               >
                 {item.label}
               </Link>
             ))}
-            <div className="mt-3 flex flex-col gap-2 border-t border-white/10 pt-3">
+            <div className="mt-3 flex flex-col gap-2 border-t border-[#EFECE6] pt-3">
               <div className="flex items-center gap-2">
                 <a
                   href={`${APP_URL}/login`}

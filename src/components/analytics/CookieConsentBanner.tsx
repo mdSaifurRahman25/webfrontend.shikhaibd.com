@@ -48,14 +48,14 @@ export default function CookieConsentBanner() {
         <div
           role="dialog"
           aria-label="Cookie consent"
-          className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-2xl rounded-2xl border border-white/15 bg-zinc-950/95 p-4 shadow-2xl backdrop-blur-md sm:flex sm:items-center sm:justify-between sm:gap-4"
+          className="dark-surface fixed inset-x-4 bottom-4 z-50 mx-auto max-w-2xl rounded-2xl border border-white/15 bg-[#16181D]/95 p-4 text-white shadow-2xl backdrop-blur-md sm:flex sm:items-center sm:justify-between sm:gap-4"
         >
           <p className="text-xs leading-relaxed text-zinc-300">
             We use essential cookies for secure login and optional analytics
             cookies to improve ShikhaiBD. Read our{" "}
             <Link
               href="/privacy-policy"
-              className="text-cyan-300 underline hover:text-cyan-200"
+              className="text-[#4ADE80] underline hover:text-[#86EFAC]"
             >
               Privacy Policy
             </Link>
@@ -65,14 +65,14 @@ export default function CookieConsentBanner() {
             <button
               type="button"
               onClick={() => handleChoice("rejected")}
-              className="rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-white/10"
+              className="cursor-pointer rounded-xl border border-white/15 px-3 py-1.5 text-xs font-medium text-zinc-300 hover:bg-white/10"
             >
               Essential Only
             </button>
             <button
               type="button"
               onClick={() => handleChoice("accepted")}
-              className="rounded-xl bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-500"
+              className="cursor-pointer rounded-xl bg-[#1B6B44] px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#14532D]"
             >
               Accept All
             </button>

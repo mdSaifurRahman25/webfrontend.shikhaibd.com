@@ -155,9 +155,9 @@ export default function MarketingHomeContent({
 
   return (
     <main className="relative z-10 flex-1">
-      {/* Top Announcement Bar */}
-      <div className="border-b border-indigo-500/20 bg-indigo-500/10 px-4 py-2 text-center text-xs text-indigo-200">
-        <span className="mr-2 rounded-full bg-indigo-500 px-2 py-0.5 text-[10px] font-bold text-white">
+      {/* Top Announcement Bar (Deep Forest Banner) */}
+      <div className="dark-banner border-b border-[#1F3D2E] bg-[#122019] px-4 py-2 text-center text-xs text-zinc-200">
+        <span className="mr-2 rounded-full bg-[#22C55E] px-2 py-0.5 text-[10px] font-bold text-[#0A140F]">
           {isBn ? "নতুন" : "NEW"}
         </span>
         {isBn
@@ -167,25 +167,25 @@ export default function MarketingHomeContent({
 
       {/* Hero Section */}
       <section className="mx-auto max-w-7xl px-4 pt-16 pb-16 text-center sm:px-6 sm:pt-24 lg:px-8">
-        <span className="mb-5 inline-flex items-center gap-1.5 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-medium text-cyan-300">
+        <span className="mb-5 inline-flex items-center gap-1.5 rounded-full border border-[#1B6B44]/25 bg-[#E7F3EC] px-3.5 py-1 text-xs font-semibold text-[#166534]">
           <Sparkles className="h-3.5 w-3.5" />
           {isBn
             ? "বাংলাদেশের ১ম মাল্টি-টেন্যান্ট LMS SaaS + মোবাইল অ্যাপ"
             : "Bangladesh's Multi-Tenant LMS SaaS + Native Mobile App"}
         </span>
 
-        <h1 className="mx-auto max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+        <h1 className="mx-auto max-w-4xl font-serif text-4xl font-bold leading-tight tracking-tight text-[#16181D] sm:text-5xl lg:text-6xl">
           {isBn ? (
             <>
               হিসাব সামলানো থেকে অনলাইন কোর্স বিক্রি —{" "}
-              <span className="bg-gradient-to-r from-indigo-400 via-violet-400 to-cyan-400 bg-clip-text text-transparent">
+              <span className="text-[#1B6B44]">
                 সবকিছু এখন ShikhaiBD-তে
               </span>
             </>
           ) : (
             <>
               From Managing Batches to Selling Courses —{" "}
-              <span className="bg-gradient-to-r from-indigo-400 via-violet-400 to-cyan-400 bg-clip-text text-transparent">
+              <span className="text-[#1B6B44]">
                 Everything Runs on ShikhaiBD
               </span>
             </>

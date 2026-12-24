@@ -1,25 +1,33 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-sans: var(--font-hind-siliguri), var(--font-sans), "Plus Jakarta Sans", sans-serif;
+  --font-serif: var(--font-serif), var(--font-hind-siliguri), "Newsreader", Georgia, serif;
+}
+
 :root {
-  color-scheme: dark;
-  --background: #000000;
-  --foreground: #ffffff;
-  --primary: #6366f1;
-  --accent: #06b6d4;
+  color-scheme: light;
+  --background: #f7f5f0;
+  --foreground: #16181d;
+  --surface: #ffffff;
+  --border-warm: #e8e4dc;
+  --primary: #1b6b44;
+  --primary-hover: #14532d;
+  --accent: #b8581e;
 }
 
 html {
   min-height: 100%;
-  background-color: #000000;
+  background-color: #f7f5f0;
   scroll-behavior: smooth;
 }
 
 body {
   min-height: 100vh;
   margin: 0;
-  background-color: #000000;
-  color: #ffffff;
-  font-family: var(--font-hind-siliguri), var(--font-geist-sans), sans-serif;
+  background-color: #f7f5f0;
+  color: #16181d;
+  font-family: var(--font-hind-siliguri), var(--font-sans), sans-serif;
 }
 
 .move-gradient {
@@ -36,15 +44,13 @@ body {
   z-index: -1;
   background: linear-gradient(
     90deg,
-    #6366f1 0%,
-    #818cf8 16.66%,
-    #06b6d4 33.33%,
-    #6366f1 50%,
-    #818cf8 66.66%,
-    #06b6d4 83.33%,
-    #6366f1 100%
+    #1b6b44 0%,
+    #166534 25%,
+    #15803d 50%,
+    #166534 75%,
+    #1b6b44 100%
   );
-  animation: move-gradient 5s linear infinite;
+  animation: move-gradient 6s linear infinite;
   will-change: transform;
 }
 
@@ -57,11 +63,11 @@ body {
   }
 }
 
-/* Smooth Shimmer Skeleton System (Zero Layout Shift) */
+/* Smooth Shimmer Skeleton System (Warm Cream Light Theme) */
 .shimmer-skeleton {
   position: relative;
   overflow: hidden;
-  background-color: rgba(255, 255, 255, 0.05);
+  background-color: #f0ede6;
 }
 
 .shimmer-skeleton::after {
@@ -72,11 +78,10 @@ body {
   background: linear-gradient(
     90deg,
     transparent 0%,
-    rgba(255, 255, 255, 0.08) 45%,
-    rgba(99, 102, 241, 0.12) 55%,
+    rgba(255, 255, 255, 0.72) 50%,
     transparent 100%
   );
-  animation: shikhai-shimmer 1.6s ease-in-out infinite;
+  animation: shikhai-shimmer 1.8s ease-in-out infinite;
   will-change: transform;
 }
 
@@ -84,4 +89,67 @@ body {
   100% {
     transform: translateX(100%);
   }
+}
+
+/*
+ * Editorial Emerald & Warm Cream Sitewide Bridge:
+ * Ensures all marketing pages, blog articles, pricing tables, and free tools
+ * inherit Warm Cream (#F7F5F0), Pure White Cards (#FFFFFF), Charcoal Ink (#16181D),
+ * and Forest Emerald (#1B6B44) accents consistently without contrast issues.
+ */
+.editorial-site :where(.bg-black, [class*="bg-black/"], [class*="bg-zinc-950"], [class*="bg-zinc-900"]):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *) {
+  background-color: #f7f5f0;
+  color: #16181d;
+}
+
+.editorial-site :where([class*="bg-white/[0.02]"], [class*="bg-white/[0.03]"], [class*="bg-white/[0.04]"], [class*="bg-white/[0.05]"]):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *) {
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(22, 24, 29, 0.04);
+}
+
+.editorial-site :where([class*="border-white/10"], [class*="border-white/15"], [class*="border-white/20"], [class*="border-zinc-800"]):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *) {
+  border-color: #e8e4dc;
+}
+
+.editorial-site :where(.text-white):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #16181d;
+}
+
+.editorial-site :where(.text-zinc-100, .text-zinc-200):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #292524;
+}
+
+.editorial-site :where(.text-zinc-300):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #44403c;
+}
+
+.editorial-site :where(.text-zinc-400):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #57534e;
+}
+
+.editorial-site :where(.text-zinc-500):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #78716c;
+}
+
+.editorial-site :where(.text-indigo-200, .text-indigo-300, .text-indigo-400, .text-cyan-300, .text-cyan-400):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #1b6b44;
+}
+
+.editorial-site :where(.text-emerald-300, .text-emerald-400):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #166534;
+}
+
+.editorial-site :where(.text-amber-300, .text-amber-400):not(.dark-surface):not(.dark-surface *):not(.dark-banner):not(.dark-banner *):not(.btn-solid):not(.btn-solid *) {
+  color: #b8581e;
+}
+
+.editorial-site :where(input, select, textarea):not(.dark-surface *):not(.dark-banner *) {
+  background-color: #ffffff;
+  color: #16181d;
+  border-color: #ddd8ce;
+}
+
+.editorial-site select option {
+  background-color: #ffffff;
+  color: #16181d;
 }
