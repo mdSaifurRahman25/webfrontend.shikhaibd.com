@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -13,6 +14,7 @@ const APP_URL =
 
 export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const isBn = locale === "bn";
 
   const links = isBn
@@ -48,16 +50,28 @@ export default function Navbar({ locale = "bn" }: { locale?: SupportedLocale }) 
           />
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex">
-          {links.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-sm font-medium text-[#57534E] transition hover:text-[#16181D]"
-            >
-              {item.label}
-            </Link>
-          ))}
+        <nav className="hidden items-center gap-1.5 md:flex">
+          {links.map((item) => {
+            const isActive =
+              pathname === item.href ||
+              (item.href !== "/" &&
+                item.href !== "/en" &&
+                pathname?.startsWith(`${item.href}/`));
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={cn(
+                  "rounded-xl px-3.5 py-2 text-sm font-medium transition-all duration-200",
+                  isActive
+                    ? "bg-[#E7F3EC] font-semibold text-[#166534]"
+                    : "text-[#57534E] hover:bg-[#EFECE6] hover:text-[#16181D]"
+                )}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="hidden items-center gap-2.5 md:flex">
