@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import {
   Loader2,
   Mic,
@@ -10,8 +10,84 @@ import {
   X,
 } from "lucide-react";
 
-const API_URL =
-  process.env.NEXT_PUBLIC_API_URL || "https://api.shikhaibd.com/api/v1";
+function renderInlineMarkdown(text: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  const regex = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  let key = 0;
+
+  while ((match = regex.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index));
+    }
+    const token = match[0];
+    if (token.startsWith("**") && token.endsWith("**")) {
+      parts.push(
+        <strong key={key++} className="font-semibold text-[#16181D]">
+          {token.slice(2, -2)}
+        </strong>
+      );
+    } else if (token.startsWith("*") && token.endsWith("*")) {
+      parts.push(
+        <em key={key++} className="italic text-[#44403C]">
+          {token.slice(1, -1)}
+        </em>
+      );
+    } else if (token.startsWith("`") && token.endsWith("`")) {
+      parts.push(
+        <code
+          key={key++}
+          className="rounded bg-[#F2EFE9] px-1 py-0.5 font-mono text-[11px] text-[#166534]"
+        >
+          {token.slice(1, -1)}
+        </code>
+      );
+    }
+    lastIndex = regex.lastIndex;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+  return parts;
+}
+
+function FormattedAiMessage({ content }: { content: string }) {
+  const lines = content.split("\n");
+  return (
+    <div className="space-y-1.5">
+      {lines.map((rawLine, idx) => {
+        const line = rawLine.trim();
+        if (!line) return <div key={idx} className="h-1" />;
+
+        if (/^#{1,3}\s+/.test(line)) {
+          return (
+            <p key={idx} className="pt-1 font-bold text-[#166534]">
+              {renderInlineMarkdown(line.replace(/^#{1,3}\s+/, ""))}
+            </p>
+          );
+        }
+
+        if (/^[-*•]\s+/.test(line)) {
+          return (
+            <div key={idx} className="flex items-start gap-1.5 pl-1">
+              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#1B6B44]" />
+              <span className="flex-1">
+                {renderInlineMarkdown(line.replace(/^[-*•]\s+/, ""))}
+              </span>
+            </div>
+          );
+        }
+
+        return <p key={idx}>{renderInlineMarkdown(line)}</p>;
+      })}
+    </div>
+  );
+}
+
+const CORE_API_URL =
+  process.env.NEXT_PUBLIC_CORE_API_URL || "https://api.shikhaibd.com/api/v1";
 
 const LEAD_STORAGE_KEY = "shikhai_ask_ai_lead_v1";
 
@@ -191,7 +267,7 @@ export default function AskAiWidget() {
     setSending(true);
 
     try {
-      const res = await fetch(`${API_URL}/ai/public/chat`, {
+      const res = await fetch(`${CORE_API_URL}/ai/public/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -382,7 +458,11 @@ export default function AskAiWidget() {
                           : "border border-[#E8E4DC] bg-white text-[#16181D] shadow-xs"
                       }`}
                     >
-                      <p className="whitespace-pre-wrap">{msg.content}</p>
+                      {msg.role === "assistant" ? (
+                        <FormattedAiMessage content={msg.content} />
+                      ) : (
+                        <p className="whitespace-pre-wrap">{msg.content}</p>
+                      )}
                     </div>
                   </div>
                 ))}
