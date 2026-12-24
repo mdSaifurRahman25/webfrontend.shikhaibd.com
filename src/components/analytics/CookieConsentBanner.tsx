@@ -49,7 +49,7 @@ export default function CookieConsentBanner() {
         <div
           role="dialog"
           aria-label="Cookie consent"
-          className="dark-surface fixed right-4 bottom-4 z-50 w-[calc(100vw-2rem)] max-w-[340px] rounded-2xl border border-white/12 bg-[#16181D]/95 p-4 text-white shadow-2xl shadow-black/25 backdrop-blur-md"
+          className="dark-surface fixed right-4 bottom-20 z-40 w-[calc(100vw-2rem)] max-w-[340px] rounded-2xl border border-white/12 bg-[#16181D]/95 p-4 text-white shadow-2xl shadow-black/25 backdrop-blur-md"
         >
           <div className="flex items-start gap-2.5">
             <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#1B6B44]/30 text-[#4ADE80]">

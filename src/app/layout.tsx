@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
 import CookieConsentBanner from "@/components/analytics/CookieConsentBanner";
+import AskAiWidget from "@/components/ai/AskAiWidget";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="editorial-site min-h-full flex flex-col bg-[#F7F5F0] text-[#16181D]">
         {children}
         <CookieConsentBanner />
+        <AskAiWidget />
       </body>
     </html>
   );
