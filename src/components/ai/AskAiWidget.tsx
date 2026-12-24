@@ -378,7 +378,7 @@ export default function AskAiWidget() {
                     <div
                       className={`max-w-[85%] rounded-2xl px-3.5 py-2.5 text-xs leading-relaxed ${
                         msg.role === "user"
-                          ? "bg-[#1B6B44] text-white"
+                          ? "btn-solid bg-[#1B6B44] text-white"
                           : "border border-[#E8E4DC] bg-white text-[#16181D] shadow-xs"
                       }`}
                     >
