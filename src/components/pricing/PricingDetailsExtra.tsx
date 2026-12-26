@@ -68,16 +68,24 @@ export default function PricingDetailsExtra({
 
   const addons = isBn
     ? [
-        { name: "+১০০ GB অ্যান্টি-পাইরেসি ভিডিও ব্যান্ডউইথ", price: "৳৬০০" },
-        { name: "+৫০ GB অতিরিক্ত ভিডিও স্টোরেজ / মাস", price: "৳৩৫০ / মাস" },
-        { name: "+১,০০০ অতিরিক্ত AI Study Tutor মেসেজ", price: "৳৪০০" },
-        { name: "+৫০০ অতিরিক্ত অ্যাক্টিভ স্টুডেন্ট / মাস", price: "৳১,০০০ / মাস" },
+        {
+          name: "নিজস্ব Branded Android App (Play Store)",
+          price: "৳১৯,৯৯০ (এককালীন)",
+          note: "পাবলিশ করার জন্য Google Play Console এককালীন $25 (~৳৩,৩৫০) ক্লায়েন্টের নিজস্ব অ্যাকাউন্টে",
+        },
+        { name: "+১০০ GB অ্যান্টি-পাইরেসি ভিডিও ব্যান্ডউইথ", price: "৳৬০০", note: "" },
+        { name: "+৫০ GB অতিরিক্ত ভিডিও স্টোরেজ / মাস", price: "৳৩৫০ / মাস", note: "" },
+        { name: "+১,০০০ অতিরিক্ত AI Study Tutor মেসেজ", price: "৳৪০০", note: "" },
       ]
     : [
-        { name: "+100 GB Anti-Piracy Video Bandwidth", price: "৳600" },
-        { name: "+50 GB Extra Video Storage / mo", price: "৳350 / mo" },
-        { name: "+1,000 Extra AI Study Tutor Messages", price: "৳400" },
-        { name: "+500 Extra Active Students / mo", price: "৳1,000 / mo" },
+        {
+          name: "Own Branded Android App (Play Store)",
+          price: "৳19,990 (One-Time)",
+          note: "Requires one-time $25 Google Play Console developer account fee (owned by client)",
+        },
+        { name: "+100 GB Anti-Piracy Video Bandwidth", price: "৳600", note: "" },
+        { name: "+50 GB Extra Video Storage / mo", price: "৳350 / mo", note: "" },
+        { name: "+1,000 Extra AI Study Tutor Messages", price: "৳400", note: "" },
       ];
 
   const faqs = isBn
@@ -215,6 +223,11 @@ export default function PricingDetailsExtra({
               <p className="mt-2 text-lg font-bold text-emerald-300">
                 {item.price}
               </p>
+              {item.note && (
+                <p className="mt-1.5 text-[11px] leading-relaxed text-zinc-400">
+                  {item.note}
+                </p>
+              )}
             </div>
           ))}
         </div>
