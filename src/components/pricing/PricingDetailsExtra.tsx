@@ -1,6 +1,9 @@
 import Link from "next/link";
-import { Check, ShieldCheck, Sparkles, X } from "lucide-react";
+import { Check, ClipboardCheck, ShieldCheck, Sparkles, X } from "lucide-react";
 import type { SupportedLocale } from "@/types/common.types";
+
+const APP_URL =
+  process.env.NEXT_PUBLIC_APP_URL || "https://app.shikhaibd.com";
 
 const COMPARISON_ROWS: Array<{
   featureBn: string;
@@ -51,6 +54,11 @@ const COMPARISON_ROWS: Array<{
     featureBn: "টিম ও স্টাফ অ্যাকাউন্ট (RBAC)",
     featureEn: "Team & Staff Accounts (RBAC)",
     values: ["1", "1", "3", "10"],
+  },
+  {
+    featureBn: "মডিউল কুইজ ও MCQ মডেল টেস্ট (নেগেটিভ মার্কিং + মেরিট লিস্ট)",
+    featureEn: "Module Quizzes & MCQ Model Tests (Negative Marking + Merit List)",
+    values: ["Basic Quiz", true, true, true],
   },
   {
     featureBn: "বিকাশ, নগদ, SSLCommerz ও EPS অটো পেমেন্ট (০% কমিশন)",
@@ -120,6 +128,86 @@ export default function PricingDetailsExtra({
 
   return (
     <section className="mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6 lg:px-8">
+      {/* Dedicated Exam Pro Plan Banner (For Coaching Centers & BCS/HSC/Admission Exam Portals) */}
+      <div className="mb-10 rounded-3xl border border-emerald-500/40 bg-gradient-to-br from-emerald-500/12 via-slate-900/80 to-indigo-500/10 p-6 sm:p-8">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl space-y-2.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/35 bg-emerald-500/15 px-3 py-0.5 text-xs font-semibold text-emerald-200">
+                <ClipboardCheck className="h-3.5 w-3.5" />
+                {isBn ? "শুধু এক্সাম পোর্টাল প্ল্যান" : "Dedicated Exam-Only Plan"}
+              </span>
+              <span className="inline-flex rounded-full border border-cyan-400/35 bg-cyan-500/15 px-3 py-0.5 text-xs font-semibold text-cyan-200">
+                {isBn ? "প্রথম ৩ মাস মাত্র ৳৪৯০/মাস!" : "৳490/mo first 3 mos!"}
+              </span>
+            </div>
+            <h3 className="text-xl font-bold text-white sm:text-2xl">
+              {isBn
+                ? "Exam Pro — ডেডিকেটেড অনলাইন MCQ ও মডেল টেস্ট পোর্টাল"
+                : "Exam Pro — Dedicated Online MCQ & Model Test Portal"}
+            </h3>
+            <p className="text-sm leading-relaxed text-zinc-300">
+              {isBn
+                ? "BCS, ব্যাংক জব, বিশ্ববিদ্যালয় ভর্তি, SSC ও HSC কোচিং সেন্টারের জন্য স্পেশাল প্ল্যান — ভিডিও হোস্টিংয়ের বাড়তি খরচ ছাড়াই নিজের .com ডোমেইনে পূর্ণাঙ্গ অনলাইন পরীক্ষা নিন।"
+                : "Built for BCS, Bank Job, University Admission, SSC & HSC coaching centers that only need a white-label online MCQ exam portal without video hosting costs."}
+            </p>
+            <div className="grid gap-2 pt-1 text-xs text-zinc-200 sm:grid-cols-2">
+              <span className="flex items-center gap-1.5">
+                <Check className="h-4 w-4 shrink-0 text-emerald-400" />
+                {isBn
+                  ? "নিজস্ব .com ডোমেইন ও ১০০% হোয়াইট-লেবেল"
+                  : "Own .com custom domain & 100% white-label"}
+              </span>
+              <span className="flex items-center gap-1.5">
+                <Check className="h-4 w-4 shrink-0 text-emerald-400" />
+                {isBn
+                  ? "১,০০০ পরীক্ষার্থী ও আনলিমিটেড MCQ মডেল টেস্ট"
+                  : "Up to 1,000 examinees & unlimited MCQ tests"}
+              </span>
+              <span className="flex items-center gap-1.5">
+                <Check className="h-4 w-4 shrink-0 text-emerald-400" />
+                {isBn
+                  ? "BCS / DU / HSC নেগেটিভ মার্কিং (-0.25 / -0.50) ও টাইমার"
+                  : "BCS / DU / HSC negative marking (-0.25 / -0.50) & timer"}
+              </span>
+              <span className="flex items-center gap-1.5">
+                <Check className="h-4 w-4 shrink-0 text-emerald-400" />
+                {isBn
+                  ? "অ্যান্টি-চিট ট্যাব লক, মেরিট লিস্ট ও ৫০০ AI ফিডব্যাক/মাস"
+                  : "Anti-cheat tab lock, Merit List & 500 AI feedbacks/mo"}
+              </span>
+            </div>
+          </div>
+
+          <div className="flex shrink-0 flex-col items-start gap-2 rounded-2xl border border-white/15 bg-slate-950/75 p-5 sm:min-w-[270px]">
+            <div className="flex items-baseline gap-1">
+              <span className="text-3xl font-bold text-white">
+                {isBn ? "৳৯৯০" : "৳990"}
+              </span>
+              <span className="text-xs text-zinc-400">
+                {isBn ? "/মাস" : "/month"}
+              </span>
+            </div>
+            <p className="text-xs font-medium text-emerald-300">
+              {isBn
+                ? "প্রথম ৩ মাস ৳৪৯০/মাস • বাৎসরিক ৳৯,৯০০ (২ মাস ফ্রি)"
+                : "৳490/mo first 3 mos • ৳9,900/yr (2 months free)"}
+            </p>
+            <a
+              href={`${APP_URL}/register?role=instructor&plan=exam_pro`}
+              className="mt-2 inline-flex w-full items-center justify-center rounded-xl bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+            >
+              {isBn ? "Exam Pro শুরু করুন" : "Start Exam Pro"}
+            </a>
+            <p className="w-full text-center text-[11px] text-zinc-400">
+              {isBn
+                ? "যেকোনো সময় Branded Android App (৳১৯,৯৯০) যুক্ত করুন"
+                : "Add Branded Android App anytime (৳19,990 one-time)"}
+            </p>
+          </div>
+        </div>
+      </div>
+
       {/* Self-Serve vs VIP Done-For-You Setup Card */}
       <div className="mb-10 grid gap-5 md:grid-cols-2">
         <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-6">
