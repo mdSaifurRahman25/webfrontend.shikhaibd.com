@@ -587,7 +587,7 @@ export default function WebAdminPortalApp({ portalSlug }: { portalSlug: string }
 
   if (checkingAuth) {
     return (
-      <div className="min-h-screen bg-slate-950 p-6 sm:p-10">
+      <div className="dark-surface relative z-[70] min-h-screen bg-slate-950 p-6 sm:p-10">
         <div className="mx-auto max-w-5xl space-y-4">
           <Shimmer className="h-14 w-64" />
           <div className="grid gap-4 sm:grid-cols-3">
@@ -603,7 +603,7 @@ export default function WebAdminPortalApp({ portalSlug }: { portalSlug: string }
   // FOUNDER LOGIN SCREEN
   if (!adminEmail) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-12 text-slate-100">
+      <div className="dark-surface relative z-[70] flex min-h-screen items-center justify-center bg-slate-950 px-4 py-12 text-slate-100">
         <div className="w-full max-w-md rounded-3xl border border-slate-800 bg-slate-900/90 p-7 shadow-2xl">
           <div className="mb-5 flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-400">
@@ -668,9 +668,9 @@ export default function WebAdminPortalApp({ portalSlug }: { portalSlug: string }
   ];
 
   return (
-    <div className="flex min-h-screen bg-slate-950 text-slate-100">
-      {/* Desktop Sidebar */}
-      <aside className="hidden w-64 shrink-0 flex-col justify-between border-r border-slate-800 bg-slate-900/70 p-4 lg:flex">
+    <div className="dark-surface relative z-[70] flex min-h-screen bg-slate-950 text-slate-100">
+      {/* Desktop Sticky Sidebar */}
+      <aside className="hidden w-64 shrink-0 flex-col justify-between border-r border-slate-800 bg-slate-900/90 p-4 lg:sticky lg:top-0 lg:flex lg:h-screen">
         <div>
           <div className="mb-6 flex items-center gap-2.5 px-2">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
@@ -724,7 +724,7 @@ export default function WebAdminPortalApp({ portalSlug }: { portalSlug: string }
       {/* Main Content */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top Header */}
-        <header className="flex items-center justify-between border-b border-slate-800 bg-slate-900/50 px-4 py-3 sm:px-6">
+        <header className="sticky top-0 z-20 flex items-center justify-between border-b border-slate-800 bg-slate-900/95 px-4 py-3 backdrop-blur sm:px-6">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -737,14 +737,24 @@ export default function WebAdminPortalApp({ portalSlug }: { portalSlug: string }
               {navItems.find((n) => n.id === tab)?.label}
             </h2>
           </div>
-          <button
-            type="button"
-            onClick={() => void loadTabData(tab)}
-            className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-300 hover:bg-slate-800"
-          >
-            <RefreshCw className="h-3.5 w-3.5" />
-            Refresh
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => void loadTabData(tab)}
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-xs font-medium text-slate-200 hover:bg-slate-700"
+            >
+              <RefreshCw className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Refresh</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => void handleLogout()}
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-rose-500/40 bg-rose-500/15 px-3 py-1.5 text-xs font-semibold text-rose-200 hover:bg-rose-500/25"
+            >
+              <LogOut className="h-3.5 w-3.5" />
+              <span>Sign Out</span>
+            </button>
+          </div>
         </header>
 
         {/* Mobile Nav Drawer */}
