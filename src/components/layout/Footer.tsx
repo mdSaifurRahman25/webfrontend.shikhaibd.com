@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ShieldCheck } from "lucide-react";
+import NewsletterSubscribeForm from "@/components/marketing/NewsletterSubscribeForm";
 import type { SupportedLocale } from "@/types/common.types";
 
 const APP_URL =
@@ -48,6 +49,11 @@ export default function Footer({ locale = "bn" }: { locale?: SupportedLocale }) 
                 <a href={`${APP_URL}/courses`} className="hover:text-white">
                   {isBn ? "কোর্স মার্কেটপ্লেস" : "Course Marketplace"}
                 </a>
+              </li>
+              <li>
+                <Link href="/docs" className="hover:text-white">
+                  {isBn ? "ডকুমেন্টেশন ও গাইড (Docs)" : "Docs & Setup Guides"}
+                </Link>
               </li>
               <li>
                 <a href={`${APP_URL}/register`} className="hover:text-white">
@@ -113,6 +119,13 @@ export default function Footer({ locale = "bn" }: { locale?: SupportedLocale }) 
               <span className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-zinc-300">
                 bKash / Nagad / Cards
               </span>
+            </div>
+
+            <div className="mt-5 space-y-2">
+              <p className="text-xs font-semibold text-white">
+                {isBn ? "নিউজলেটার সাবস্ক্রাইব করুন" : "Subscribe to Newsletter"}
+              </p>
+              <NewsletterSubscribeForm locale={locale} source="footer" />
             </div>
           </div>
         </div>

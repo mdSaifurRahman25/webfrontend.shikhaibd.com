@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
+import { Toaster } from "react-hot-toast";
 import CookieConsentBanner from "@/components/analytics/CookieConsentBanner";
 import AskAiWidget from "@/components/ai/AskAiWidget";
 import "./globals.css";
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <CookieConsentBanner />
         <AskAiWidget />
+        <Toaster position="bottom-right" />
       </body>
     </html>
   );
